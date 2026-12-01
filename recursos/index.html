@@ -460,8 +460,9 @@
     texto('d-bajada', d.bajada);
     texto('d-descripcion', d.descripcionDestacada || d.descripcion);
     texto('d-apoyo', d.apoyo);
-    $('d-imagen').innerHTML = d.imagen
-      ? '<img src="' + esc(d.imagen) + '" alt="' + esc(d.alt || ('Imagen conceptual de ' + d.nombre)) + '" width="1200" height="900" decoding="async">'
+    const imagenDestacada = d.imagen || 'xfocus-ai-video-creator.webp';
+    $('d-imagen').innerHTML = imagenDestacada
+      ? '<img src="' + esc(imagenDestacada) + '" alt="' + esc(d.alt || ('Imagen conceptual de ' + d.nombre)) + '" width="1200" height="900" decoding="async">'
       : imagenTemporal(d);
     $('d-boton').innerHTML = botonRecurso(d, 'Obtener recurso gratuito');
     seccion.hidden = false;
