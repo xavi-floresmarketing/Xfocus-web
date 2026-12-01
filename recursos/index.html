@@ -366,7 +366,7 @@
 {
   /* Datos de la Biblioteca: se refrescan en caliente desde Apps Script (doGet con ?accion=datos).
      El bloque "xf-datos" es solo una foto inicial para pintar algo mientras llega esa respuesta. */
-  const WEBAPP_URL = 'REEMPLAZA_CON_TU_URL_EXEC'; // ej.: https://script.google.com/macros/s/XXXXXXXX/exec
+  const WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbxix6TG-5HX8ahcxLUznvadB8Up3QaGQmWrHkSQmyAFdWY0MOfqKWWya06-5RcmdkqZ/exec'; // ej.: https://script.google.com/macros/s/XXXXXXXX/exec
   let DATOS = {};
   try { DATOS = JSON.parse(document.getElementById('xf-datos').textContent || '{}'); } catch (e) { DATOS = {}; }
   let RECURSOS = Array.isArray(DATOS.recursos) ? DATOS.recursos : [];
