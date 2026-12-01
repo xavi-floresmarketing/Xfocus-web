@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<base target="_top">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XFOCUS AI Marketing Toolkit | Recursos gratuitos de marketing digital</title>
+<meta name="description" content="Descubre herramientas gratuitas de inteligencia artificial para crear contenido, mejorar tu marketing digital y hacer crecer tu negocio. Un nuevo recurso cada semana.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="XFOCUS AI Marketing Toolkit | Recursos gratuitos de marketing digital">
+<meta property="og:description" content="Descubre herramientas gratuitas de inteligencia artificial para crear contenido, mejorar tu marketing digital y hacer crecer tu negocio. Un nuevo recurso cada semana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blanco: #FFFFFF;
+    --nube: #F8F9FA;
+    --tinta: #202124;
+    --tinta-2: #5F6368;
+    --linea: #DADCE0;
+    --rojo: #EA4335;
+    --rojo-texto: #D93025;
+    --azul: #1A73E8;
+    --azul-osc: #1557B0;
+    --verde: #188038;
+    --noche: #17191F;
+    --noche-texto: #C9CCD1;
+    --titular: "Montserrat", "Arial Black", Arial, sans-serif;
+    --texto: "Roboto", Arial, Helvetica, sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { margin: 0; }
+  body { background: var(--blanco); color: var(--tinta); font: 16px/1.55 var(--texto); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  a { color: var(--azul); }
+  img { display: block; max-width: 100%; }
+  .envoltura { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .icono { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+  header { border-bottom: 1px solid var(--linea); }
+  header .envoltura { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
+  .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--tinta); }
+  .marca span { font: 900 20px/1 var(--titular); letter-spacing: .02em; }
+  .firma { font: 500 13px/1 var(--texto); color: var(--tinta-2); }
+
+  .boton { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; font: 700 16px/1.2 var(--titular); color: var(--blanco); background: var(--azul); border: 0; border-radius: 8px; padding: 16px 24px; cursor: pointer; text-decoration: none; text-align: center; transition: background .15s, transform .15s; }
+  .boton:hover { background: var(--azul-osc); }
+  .boton:active { transform: translateY(1px); }
+  .boton[disabled] { opacity: .6; cursor: progress; }
+  .boton-claro { color: var(--tinta); background: var(--blanco); border: 1.5px solid var(--tinta); }
+  .boton-claro:hover { background: var(--nube); }
+  a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
+  .destacado a:focus-visible { outline-color: var(--blanco); }
+
+  .etiqueta { display: inline-flex; align-items: center; gap: 8px; font: 700 12px/1 var(--texto); letter-spacing: .12em; text-transform: uppercase; color: var(--rojo-texto); margin: 0 0 18px; }
+  .etiqueta::before { content: ""; width: 22px; height: 3px; background: var(--rojo); }
+  h1 { font: 800 clamp(34px, 5.2vw, 56px)/1.06 var(--titular); letter-spacing: -.02em; margin: 0 0 20px; text-wrap: balance; max-width: 16ch; }
+  h1 em { font-style: normal; color: var(--rojo); }
+  h2 { font: 800 clamp(26px, 3.4vw, 36px)/1.12 var(--titular); letter-spacing: -.015em; margin: 0 0 12px; text-wrap: balance; }
+  .bajada { font-size: 18px; color: var(--tinta-2); margin: 0 0 22px; max-width: 54ch; }
+
+  .portada .envoltura { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .6fr); gap: 48px; align-items: center; padding-block: clamp(36px, 5.5vw, 72px) clamp(36px, 5vw, 64px); }
+  .promesa { display: flex; align-items: center; gap: 10px; font: 700 17px/1.3 var(--titular); margin: 0 0 26px; }
+  .promesa::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--rojo); flex: none; }
+  .concepto { display: grid; gap: 4px; margin: 0; font: 800 clamp(30px, 4.4vw, 62px)/1.02 var(--titular); letter-spacing: -.025em; color: #80868B; text-align: right; }
+  .concepto span:last-child { color: var(--rojo); }
+
+  .destacado { background: var(--noche); color: var(--blanco); }
+  .destacado .envoltura { display: grid; grid-template-columns: minmax(0, 55fr) minmax(0, 45fr); grid-template-areas: "cabeza imagen" "accion imagen"; column-gap: clamp(32px, 5vw, 64px); padding-block: clamp(48px, 7vw, 96px); }
+  .destacado-cabeza { grid-area: cabeza; align-self: end; }
+  .destacado-accion { grid-area: accion; align-self: start; padding-top: 18px; }
+  .destacado-imagen { grid-area: imagen; align-self: center; margin: 0; }
+  .destacado-imagen img, .destacado-imagen svg { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 18px; }
+  .marcas { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 20px; }
+  .numero { font: 700 12px/1 var(--texto); letter-spacing: .12em; text-transform: uppercase; color: #FF8A7E; }
+  .destacado h2 { font-size: clamp(36px, 4.8vw, 54px); line-height: 1.04; margin: 0 0 10px; }
+  .lema { font: 700 clamp(19px, 2vw, 23px)/1.3 var(--titular); margin: 0 0 16px; }
+  .destacado .descripcion { color: var(--noche-texto); font-size: 17px; max-width: 50ch; margin: 0; }
+  .apoyo { font-weight: 500; margin: 0 0 22px; }
+  .nota-boton { font-size: 13px; color: #A9ADB4; margin: 12px 0 0; }
+
+  .pill { display: inline-flex; align-items: center; gap: 6px; font: 700 12px/1 var(--texto); letter-spacing: .04em; padding: 6px 10px; border-radius: 999px; white-space: nowrap; }
+  .pill .icono { width: 14px; height: 14px; stroke-width: 2; }
+  .pill.disponible { background: #E6F4EA; color: #137333; }
+  .pill.disponible::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--verde); }
+  .pill.proximamente { background: #EEF0F2; color: var(--tinta-2); }
+  .pill.nuevo { background: #C5221F; color: var(--blanco); }
+  .destacado .pill.disponible { text-transform: uppercase; letter-spacing: .1em; }
+
+  .beneficios .envoltura { padding-block: clamp(44px, 6vw, 80px); }
+  .rejilla-beneficios { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 28px 0 0; padding: 0; list-style: none; }
+  .rejilla-beneficios li { display: flex; align-items: center; gap: 14px; padding: 18px; border: 1px solid var(--linea); border-radius: 12px; font: 500 16px/1.35 var(--texto); }
+  .rejilla-beneficios .icono { width: 28px; height: 28px; color: var(--rojo); }
+
+  .acceso { background: var(--nube); border-block: 1px solid var(--linea); }
+  .acceso .envoltura { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); gap: clamp(32px, 5vw, 64px); align-items: start; padding-block: clamp(48px, 7vw, 88px); }
+  .acceso-intro p { margin: 0 0 14px; max-width: 46ch; }
+  .acceso-intro .complemento { font-weight: 500; }
+  .acceso-intro .recuperar { font-size: 14px; color: var(--tinta-2); }
+  .caja { background: var(--blanco); border: 1px solid var(--linea); border-radius: 16px; padding: clamp(20px, 3vw, 32px); }
+  form { display: grid; gap: 16px; }
+  .campo { display: grid; gap: 6px; }
+  label { font: 500 14px/1.3 var(--texto); }
+  label small { color: var(--tinta-2); font-weight: 400; }
+  input[type=text], input[type=email], input[type=tel] {
+    width: 100%; font: 16px/1.2 var(--texto); color: var(--tinta); background: var(--blanco);
+    border: 1.5px solid var(--linea); border-radius: 8px; padding: 13px 14px; transition: border-color .15s;
+  }
+  input:focus { outline: none; border-color: var(--azul); box-shadow: 0 0 0 3px rgba(26,115,232,.18); }
+  .ayuda { font-size: 13px; color: var(--tinta-2); margin: 0; }
+  .ayuda b { color: var(--verde); font-weight: 500; }
+  .acepto { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--tinta-2); }
+  .acepto input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--azul); flex: none; }
+  .trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .error { color: var(--rojo-texto); font-size: 14px; margin: 0; min-height: 1em; }
+  .nota { font-size: 13px; color: var(--tinta-2); margin: 0; }
+  .listo { scroll-margin-top: 24px; }
+  .listo:focus { outline: none; }
+  .listo h3 { font: 800 26px/1.2 var(--titular); margin: 0 0 8px; }
+  .listo p { margin: 0 0 10px; }
+  .listo-nombre { font: 700 18px/1.3 var(--titular); }
+  .listo .boton { margin: 6px 0 4px; width: 100%; }
+  .pasos { margin: 14px 0 16px; padding-left: 22px; }
+  .pasos li { margin: 0 0 4px; }
+  .enlace { background: none; border: 0; padding: 8px 0 0; font: 500 14px/1.3 var(--texto); color: var(--azul); text-decoration: underline; cursor: pointer; }
+
+  .biblioteca .envoltura { padding-block: clamp(48px, 7vw, 96px); }
+  .subtitulo { color: var(--tinta-2); font-size: 17px; margin: 0; max-width: 60ch; }
+  .rejilla-recursos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 32px 0 0; padding: 0; list-style: none; }
+  .tarjeta { display: flex; flex-direction: column; gap: 10px; padding: 20px; border-radius: 14px; border: 1px solid var(--linea); background: var(--nube); }
+  .tarjeta.disponible { background: var(--blanco); box-shadow: 0 1px 2px rgba(32,33,36,.06), 0 10px 24px -18px rgba(32,33,36,.45); }
+  .tarjeta.nuevo { border: 1.5px solid var(--rojo); }
+  .tarjeta-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .tarjeta-top .pills { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tarjeta-icono { width: 44px; height: 44px; border-radius: 10px; display: grid; place-items: center; background: var(--blanco); border: 1px solid var(--linea); color: #80868B; }
+  .tarjeta.disponible .tarjeta-icono { color: var(--rojo); background: #FDECEA; border-color: #F8CFCA; }
+  .tarjeta .num { font: 700 12px/1 var(--texto); letter-spacing: .1em; text-transform: uppercase; color: var(--tinta-2); margin-top: 4px; }
+  .tarjeta h3 { font: 800 19px/1.25 var(--titular); margin: 0; }
+  .tarjeta.proximamente h3 { color: #3C4043; }
+  .tarjeta p { margin: 0; font-size: 15px; color: var(--tinta-2); }
+  .tarjeta .pie { margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .fecha { font-size: 13px; color: var(--tinta-2); }
+  .tarjeta .boton { min-height: 44px; padding: 11px 18px; font-size: 15px; }
+
+  .asesoria .envoltura { padding-block: 0 clamp(48px, 7vw, 88px); }
+  .asesoria-caja { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; padding: clamp(24px, 4vw, 36px); border: 1px solid var(--linea); border-radius: 16px; }
+  .asesoria h2 { font-size: clamp(22px, 2.6vw, 28px); margin: 0 0 6px; }
+  .asesoria p { margin: 0; color: var(--tinta-2); max-width: 60ch; }
+  .asesoria-caja > div { flex: 1 1 420px; }
+  .asesoria-caja .boton { flex: none; }
+
+  .canal { background: var(--nube); border-top: 1px solid var(--linea); }
+  .canal .envoltura { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-block: 28px; }
+  .canal h2 { font: 800 22px/1.25 var(--titular); margin: 0 0 4px; }
+  .canal p { margin: 0; color: var(--tinta-2); }
+  .suscribir { display: inline-flex; align-items: center; gap: 10px; font: 700 16px/1 var(--titular); color: var(--blanco); background: var(--tinta); text-decoration: none; padding: 15px 20px; border-radius: 8px; }
+  .suscribir:hover { background: #000; }
+  .suscribir svg { width: 24px; height: 17px; flex: none; }
+  footer { font-size: 13px; color: var(--tinta-2); }
+  footer .envoltura { padding-block: 20px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+  .vista-previa { background: #FFF8E1; border-bottom: 1px solid #F1D68B; font-size: 14px; }
+  .vista-previa .envoltura { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding-block: 10px; }
+  .vista-previa button { font: 500 14px/1 var(--texto); padding: 10px 14px; min-height: 40px; border-radius: 999px; border: 1px solid #C9A227; background: var(--blanco); color: var(--tinta); cursor: pointer; }
+  .vista-previa button[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--blanco); }
+  .aviso { position: fixed; z-index: 10; left: 50%; bottom: 20px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); background: var(--tinta); color: var(--blanco); font-size: 14px; padding: 12px 16px; border-radius: 10px; box-shadow: 0 8px 24px rgba(32,33,36,.28); }
+
+  @media (max-width: 960px) {
+    .rejilla-recursos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 860px) {
+    .portada .envoltura { grid-template-columns: 1fr; gap: 24px; }
+    .concepto { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 20px; text-align: left; }
+    .destacado .envoltura { grid-template-columns: 1fr; grid-template-areas: "cabeza" "imagen" "accion"; row-gap: 28px; }
+    .destacado-accion { padding-top: 0; }
+    .acceso .envoltura { grid-template-columns: 1fr; }
+    .rejilla-beneficios { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .firma { display: none; }
+  }
+  @media (max-width: 600px) {
+    .rejilla-recursos { grid-template-columns: 1fr; }
+    .rejilla-beneficios li { flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px; font-size: 15px; }
+    .boton { width: 100%; }
+    .tarjeta .boton { width: auto; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+  <div class="vista-previa" id="vista-previa" hidden>
+    <div class="envoltura">
+      <span>Vista previa del diseño.</span>
+      <span role="group" aria-label="Ver la página como">
+        <button type="button" data-modo="visitante" aria-pressed="true">Visitante</button>
+        <button type="button" data-modo="registrado" aria-pressed="false">Usuario registrado</button>
+      </span>
+    </div>
+  </div>
+  <div class="aviso" id="aviso" role="status" hidden></div>
+
+  <header>
+    <div class="envoltura">
+      <a class="marca" href="https://www.xfocus.online" rel="noopener">
+        <span>XFOCUS</span>
+      </a>
+      <span class="firma">Un clic por delante</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada" aria-labelledby="titulo-portada">
+      <div class="envoltura">
+        <div>
+          <p class="etiqueta">XFOCUS AI Marketing Toolkit</p>
+          <h1 id="titulo-portada">Inteligencia artificial para hacer <em>crecer</em> tu negocio.</h1>
+          <p class="bajada">Descubre herramientas gratuitas de inteligencia artificial diseñadas para emprendedores, profesionales y empresas que quieren mejorar su marketing digital.</p>
+          <p class="promesa">Una nueva herramienta. Cada semana.</p>
+          <a class="boton" id="boton-explorar" href="#destacado" data-ir="destacado">Explorar recursos gratuitos</a>
+        </div>
+        <p class="concepto"><span>Aprende.</span> <span>Crea.</span> <span>Aplica.</span> <span>Crece.</span></p>
+      </div>
+    </section>
+
+    <section class="destacado" id="destacado" aria-labelledby="titulo-destacado" hidden>
+      <div class="envoltura">
+        <div class="destacado-cabeza">
+          <div class="marcas">
+            <span class="numero" id="d-numero"></span>
+            <span class="pill disponible">Disponible esta semana</span>
+          </div>
+          <h2 id="titulo-destacado"></h2>
+          <p class="lema" id="d-bajada"></p>
+          <p class="descripcion" id="d-descripcion"></p>
+        </div>
+        <figure class="destacado-imagen" id="d-imagen"></figure>
+        <div class="destacado-accion">
+          <p class="apoyo" id="d-apoyo"></p>
+          <div id="d-boton"></div>
+          <p class="nota-boton">Acceso gratuito. No requiere contratar nuestros servicios.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="beneficios" id="beneficios" aria-labelledby="titulo-beneficios" hidden>
+      <div class="envoltura">
+        <h2 id="titulo-beneficios"></h2>
+        <ul class="rejilla-beneficios" id="lista-beneficios"></ul>
+      </div>
+    </section>
+
+    <section class="acceso" id="acceso" aria-labelledby="titulo-acceso">
+      <div class="envoltura">
+        <div class="acceso-intro">
+          <h2 id="titulo-acceso">Tu próximo video empieza aquí.</h2>
+          <p id="acceso-descripcion">Completa tus datos para acceder gratuitamente a XFOCUS AI Video Creator.</p>
+          <p class="complemento" id="acceso-complemento">Recibirás acceso al primer recurso de XFOCUS AI Marketing Toolkit.</p>
+          <p class="recuperar" id="recuperar">¿Ya te registraste en otro dispositivo? Escribe el mismo correo y recuperas tu acceso.</p>
+        </div>
+        <div class="caja">
+          <form id="formulario" novalidate>
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="given-name" maxlength="60" required placeholder="¿Cómo te llamas?">
+            </div>
+            <div class="campo">
+              <label for="correo">Correo</label>
+              <input id="correo" name="correo" type="email" autocomplete="email" inputmode="email" maxlength="120" required placeholder="tu@correo.com">
+            </div>
+            <div class="campo">
+              <label for="whatsapp">WhatsApp <small>(opcional)</small></label>
+              <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="+593 99 999 9999">
+              <p class="ayuda"><b>También podemos enviarte el recurso a tu WhatsApp.</b> Escríbelo con el código de país.</p>
+            </div>
+            <div class="trampa" aria-hidden="true">
+              <label for="web">No llenar</label>
+              <input id="web" name="web" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <label class="acepto" for="acepto">
+              <input id="acepto" name="acepto" type="checkbox" required>
+              <span>Acepto recibir los recursos de XFocus por correo. Puedo darme de baja cuando quiera.</span>
+            </label>
+            <button id="enviar" class="boton" type="submit">Acceder al recurso gratuito</button>
+            <p class="error" id="error" role="alert"></p>
+            <p class="nota">Sin spam. Solo los recursos de la biblioteca.</p>
+          </form>
+
+          <div class="listo" id="listo" tabindex="-1" hidden>
+            <h3>¡Ya estás un clic por delante!</h3>
+            <p id="listo-texto"></p>
+            <p class="listo-nombre" id="listo-nombre"></p>
+            <a class="boton" id="listo-boton" href="#" target="_blank" rel="noopener">Descargar documento</a>
+            <ol class="pasos">
+              <li>Descarga y abre el documento.</li>
+              <li>Copia el mega prompt.</li>
+              <li>Abre una nueva conversación en tu asistente de inteligencia artificial.</li>
+              <li>Pega el prompt y responde las preguntas.</li>
+              <li id="listo-paso"></li>
+            </ol>
+            <p class="nota">Cada semana incorporaremos una nueva herramienta a esta biblioteca.</p>
+            <p class="nota" id="listo-correo" hidden>También te lo enviamos a tu correo. Si no lo ves, busca en Promociones o Spam.</p>
+            <button type="button" class="enlace" id="otro-correo">¿No eres tú? Usa otro correo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="biblioteca" id="biblioteca" aria-labelledby="titulo-biblioteca">
+      <div class="envoltura">
+        <h2 id="titulo-biblioteca">Biblioteca de recursos</h2>
+        <p class="subtitulo">Una nueva herramienta de inteligencia artificial cada semana para mejorar el marketing de tu negocio.</p>
+        <ul class="rejilla-recursos" id="lista-recursos"></ul>
+      </div>
+    </section>
+
+    <section class="asesoria" aria-labelledby="titulo-asesoria">
+      <div class="envoltura">
+        <div class="asesoria-caja">
+          <div>
+            <h2 id="titulo-asesoria">¿Necesitas ayuda para implementar tu estrategia digital?</h2>
+            <p>En XFOCUS te acompañamos para transformar tus ideas en acciones de marketing adaptadas a tu negocio.</p>
+          </div>
+          <a class="boton boton-claro" href="https://www.xfocus.online" target="_blank" rel="noopener" data-asesoria>Solicitar una asesoría</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="canal" aria-labelledby="titulo-canal">
+    <div class="envoltura">
+      <div>
+        <h2 id="titulo-canal">Aprende marketing digital en YouTube</h2>
+        <p>Suscríbete para no perderte la herramienta de la próxima semana.</p>
+      </div>
+      <a class="suscribir" id="enlace-canal" href="https://www.youtube.com/@xavifloresec?sub_confirmation=1" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" rx="4" fill="#EA4335"/><path d="M9.6 4.8v7.4l6.2-3.7z" fill="#fff"/></svg>
+        Suscríbete a @xavifloresec
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="envoltura">
+      <span>© XFocus · Haz que te encuentren, haz que te elijan.</span>
+      <a href="https://www.xfocus.online" target="_blank" rel="noopener">xfocus.online</a>
+    </div>
+  </footer>
+
+<script id="xf-datos" type="application/json">{"canal":"https://www.youtube.com/@xavifloresec","destacadoId":"R01","recursos":[{"id":"R01","numero":1,"nombre":"AI Video Creator","descripcion":"Crea videos estratégicos utilizando tu celular.","icono":"video","estado":"disponible","fijado":false,"fecha":"","fechaFutura":false,"imagen":"xfocus-ai-video-creator.webp","alt":"Xavi Flores se graba con un celular en posición vertical, rodeado de tarjetas de idea, guion, claqueta, teleprompter, grabación y edición.","bajada":"De la idea a la publicación.","descripcionDestacada":"Crea videos estratégicos para redes sociales utilizando tu celular. Transforma tus ideas en guiones, títulos, descripciones, hashtags y contenido listo para grabar.","apoyo":"Sin equipos profesionales. Sin conocimientos avanzados.","tituloBeneficios":"Todo lo que necesitas para crear tu próximo video.","beneficios":[{"icono":"idea","texto":"Ideas y ganchos"},{"icono":"guion","texto":"Guiones personalizados"},{"icono":"celular","texto":"Grabación con celular"},{"icono":"teleprompter","texto":"Textos para teleprompter"},{"icono":"portada","texto":"Portadas y miniaturas"},{"icono":"hashtag","texto":"SEO y hashtags"}],"tituloFormulario":"Tu próximo video empieza aquí.","ultimoPaso":"Comienza a crear tus videos."},{"id":"R02","numero":2,"nombre":"AI Content Planner","descripcion":"Organiza y planifica el contenido de tus redes sociales.","icono":"calendario","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""},{"id":"R03","numero":3,"nombre":"AI Copywriter","descripcion":"Redacta textos comerciales y publicaciones para tu negocio.","icono":"lapiz","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""},{"id":"R04","numero":4,"nombre":"AI Local SEO","descripcion":"Mejora el posicionamiento de tu negocio en búsquedas locales.","icono":"ubicacion","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""},{"id":"R05","numero":5,"nombre":"AI WhatsApp Sales","descripcion":"Mejora la atención, el seguimiento y las conversaciones comerciales.","icono":"mensajes","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""},{"id":"R06","numero":6,"nombre":"AI Brand Builder","descripcion":"Construye una identidad de marca clara y coherente.","icono":"huella","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""},{"id":"R07","numero":7,"nombre":"AI Customer Persona","descripcion":"Identifica y comprende a tu cliente ideal.","icono":"personas","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""},{"id":"R08","numero":8,"nombre":"AI Ads Creator","descripcion":"Desarrolla propuestas de anuncios para plataformas digitales.","icono":"megafono","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""},{"id":"R09","numero":9,"nombre":"AI Product Photography","descripcion":"Mejora las fotografías comerciales utilizando tu celular.","icono":"camara","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""},{"id":"R10","numero":10,"nombre":"AI Sales Strategy","descripcion":"Desarrolla estrategias comerciales y respuestas a objeciones.","icono":"crecimiento","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""},{"id":"R11","numero":11,"nombre":"AI Reputation Manager","descripcion":"Gestiona la reputación digital y las reseñas de tu negocio.","icono":"estrella","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""},{"id":"R12","numero":12,"nombre":"AI Analytics","descripcion":"Interpreta tus métricas y optimiza los resultados de marketing.","icono":"grafico","estado":"proximamente","fijado":false,"fecha":"","fechaFutura":false,"imagen":"","alt":"","bajada":"","descripcionDestacada":"","apoyo":"","tituloBeneficios":"","beneficios":[],"tituloFormulario":"","ultimoPaso":""}],"vistaPrevia":false,"enlacesVistaPrevia":{}}</script>
+<script>
+{
+  let DATOS = {};
+  try { DATOS = JSON.parse(document.getElementById('xf-datos').textContent || '{}'); } catch (e) { DATOS = {}; }
+  const RECURSOS = Array.isArray(DATOS.recursos) ? DATOS.recursos : [];
+  const DESTACADO = RECURSOS.find(r => r.id === DATOS.destacadoId) || null;
+  const CLAVE = 'xf_acceso';
+  const TEXTO_BOTON = 'Acceder al recurso gratuito';
+  const reducir = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const estado = { registrado: false, enlaces: {} };
+  /* ENDPOINT: URL de la aplicación web de Apps Script que atiende el registro.
+     Mientras esté vacía, el formulario avisa que el registro no está conectado. */
+  const ENDPOINT = '';
+
+  const ICONOS = {
+    video: '<rect x="2.5" y="6.5" width="13" height="11" rx="2"/><path d="M15.5 10.5l6-3.5v10l-6-3.5"/>',
+    calendario: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+    lapiz: '<path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/>',
+    ubicacion: '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+    mensajes: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+    huella: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.3"/><path d="M5.8 16.2a3.6 3.6 0 0 1 6.4 0M14 10h4M14 13.5h4"/>',
+    personas: '<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.8 14.1A5 5 0 0 1 21 19"/>',
+    megafono: '<path d="M4 10v4h3l8 5V5L7 10z"/><path d="M18.5 9a4 4 0 0 1 0 6"/>',
+    camara: '<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
+    crecimiento: '<path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/>',
+    estrella: '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
+    grafico: '<path d="M4 20h16"/><path d="M7 16v-4M12 16V7M17 16v-6"/>',
+    idea: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3z"/>',
+    guion: '<path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 13h6M9 17h4"/>',
+    celular: '<rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/>',
+    teleprompter: '<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M7 8h10M7 11.5h7M12 16v4M8 20h8"/>',
+    portada: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="M21 15.5l-5-5-9 8.5"/>',
+    hashtag: '<path d="M5 9h15M4 15h15M10 3 8 21M16 3l-2 18"/>',
+    candado: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+    punto: '<circle cx="12" cy="12" r="3.5"/>',
+  };
+  const icono = (nombre) => '<svg class="icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (ICONOS[nombre] || ICONOS.punto) + '</svg>';
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const dos = (n) => String(parseInt(n, 10) || 0).padStart(2, '0');
+  const $ = (id) => document.getElementById(id);
+  const texto = (id, valor) => { const el = $(id); if (el) { el.textContent = valor || ''; el.hidden = !valor; } };
+
+  function evento(nombre, parametros) {
+    try {
+      const datos = Object.assign({ event: nombre }, parametros || {});
+      (window.dataLayer = window.dataLayer || []).push(datos);
+      if (typeof window.gtag === 'function') window.gtag('event', nombre, parametros || {});
+    } catch (e) { /* la analítica nunca debe romper la página */ }
+  }
+
+  const guardarClave = (t) => { try { if (t) localStorage.setItem(CLAVE, t); } catch (e) {} };
+  const leerClave = () => { try { return localStorage.getItem(CLAVE) || ''; } catch (e) { return ''; } };
+  const borrarClave = () => { try { localStorage.removeItem(CLAVE); } catch (e) {} };
+
+  function ir(id) {
+    const destino = $(id) && !$(id).hidden ? $(id) : $('biblioteca');
+    destino.scrollIntoView({ behavior: reducir ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  function botonRecurso(r, textoObtener) {
+    const enlace = estado.registrado && estado.enlaces[r.id];
+    return enlace
+      ? '<a class="boton" href="' + esc(enlace) + '" target="_blank" rel="noopener" data-abrir="' + esc(r.id) + '">Descargar documento</a>'
+      : '<a class="boton" href="#acceso" data-ir="acceso" data-cta="' + esc(r.id) + '">' + esc(textoObtener) + '</a>';
+  }
+
+  function imagenTemporal(r) {
+    const tarjetas = [['Gancho', 50, 90], ['Guion', 50, 330], ['Grabación', 50, 570], ['Teleprompter', 890, 90], ['Edición', 890, 330], ['Acción', 890, 570]];
+    return '<svg viewBox="0 0 1200 900" role="img" aria-label="' + esc('Ilustración temporal de ' + r.nombre) + '">' +
+      '<rect width="1200" height="900" fill="#1D2027"/>' +
+      tarjetas.map(t => '<rect x="' + t[1] + '" y="' + t[2] + '" width="260" height="120" rx="22" fill="#262A33" stroke="#3D424D" stroke-width="2"/>' +
+        '<circle cx="' + (t[1] + 40) + '" cy="' + (t[2] + 60) + '" r="9" fill="#EA4335"/>' +
+        '<text x="' + (t[1] + 64) + '" y="' + (t[2] + 70) + '" fill="#E8EAED" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="500">' + t[0] + '</text>').join('') +
+      '<rect x="470" y="70" width="260" height="760" rx="44" fill="#0E1014" stroke="#5A606B" stroke-width="6"/>' +
+      '<rect x="492" y="96" width="216" height="708" rx="30" fill="#2B303A"/>' +
+      '<rect x="545" y="120" width="110" height="30" rx="15" fill="#11131A"/><circle cx="565" cy="135" r="6" fill="#EA4335"/>' +
+      '<circle cx="600" cy="735" r="34" fill="none" stroke="#FFFFFF" stroke-width="5"/><circle cx="600" cy="735" r="24" fill="#EA4335"/></svg>';
+  }
+
+  function pintarDestacado() {
+    const seccion = $('destacado');
+    if (!DESTACADO) { seccion.hidden = true; return; }
+    const d = DESTACADO;
+    seccion.setAttribute('data-id', d.id);
+    $('d-numero').textContent = 'Recurso N.º ' + dos(d.numero);
+    $('titulo-destacado').textContent = d.nombre;
+    texto('d-bajada', d.bajada);
+    texto('d-descripcion', d.descripcionDestacada || d.descripcion);
+    texto('d-apoyo', d.apoyo);
+    $('d-imagen').innerHTML = d.imagen
+      ? '<img src="' + esc(d.imagen) + '" alt="' + esc(d.alt || ('Imagen conceptual de ' + d.nombre)) + '" width="1200" height="900" decoding="async">'
+      : imagenTemporal(d);
+    $('d-boton').innerHTML = botonRecurso(d, 'Obtener recurso gratuito');
+    seccion.hidden = false;
+  }
+
+  function pintarBeneficios() {
+    const lista = (DESTACADO && DESTACADO.beneficios) || [];
+    if (!lista.length) { $('beneficios').hidden = true; return; }
+    $('titulo-beneficios').textContent = DESTACADO.tituloBeneficios || 'Lo que incluye este recurso';
+    $('lista-beneficios').innerHTML = lista.map(b => '<li>' + icono(b.icono) + '<span>' + esc(b.texto) + '</span></li>').join('');
+    $('beneficios').hidden = false;
+  }
+
+  function pintarAcceso() {
+    const d = DESTACADO;
+    $('titulo-acceso').textContent = (d && d.tituloFormulario) || 'Accede a los recursos gratuitos.';
+    $('acceso-descripcion').textContent = d
+      ? 'Completa tus datos para acceder gratuitamente a XFOCUS ' + d.nombre + '.'
+      : 'Completa tus datos para acceder gratuitamente a la biblioteca.';
+    $('acceso-complemento').textContent = (d && Number(d.numero) === 1)
+      ? 'Recibirás acceso al primer recurso de XFOCUS AI Marketing Toolkit.'
+      : 'Recibirás acceso a los recursos disponibles de XFOCUS AI Marketing Toolkit.';
+  }
+
+  function tarjeta(r) {
+    const disponible = r.estado === 'disponible';
+    const nuevo = disponible && DESTACADO && r.id === DESTACADO.id;
+    const pills = (nuevo ? '<span class="pill nuevo">Nuevo recurso</span>' : '') +
+      (disponible ? '<span class="pill disponible">Disponible</span>'
+        : '<span class="pill proximamente">' + icono('candado') + 'Próximamente</span>');
+    let fecha = '';
+    if (r.fecha && disponible) fecha = '<span class="fecha">Publicado el ' + esc(r.fecha) + '</span>';
+    if (r.fecha && !disponible && r.fechaFutura) fecha = '<span class="fecha">Llega el ' + esc(r.fecha) + '</span>';
+    const boton = disponible ? botonRecurso(r, 'Obtener recurso') : '';
+    return '<li class="tarjeta ' + (disponible ? 'disponible' : 'proximamente') + (nuevo ? ' nuevo' : '') + '" data-id="' + esc(r.id) + '">' +
+      '<div class="tarjeta-top"><span class="tarjeta-icono">' + icono(r.icono) + '</span><span class="pills">' + pills + '</span></div>' +
+      '<span class="num">Recurso N.º ' + dos(r.numero) + '</span>' +
+      '<h3>' + esc(r.nombre) + '</h3>' +
+      '<p>' + esc(r.descripcion) + '</p>' +
+      ((fecha || boton) ? '<div class="pie">' + fecha + boton + '</div>' : '') +
+      '</li>';
+  }
+
+  function pintarBiblioteca() {
+    $('lista-recursos').innerHTML = RECURSOS.map(tarjeta).join('');
+    observarVistas();
+  }
+
+  function repintar() {
+    if (DESTACADO) $('d-boton').innerHTML = botonRecurso(DESTACADO, 'Obtener recurso gratuito');
+    pintarBiblioteca();
+  }
+
+  function mostrarListo(correoEnviado) {
+    const d = DESTACADO;
+    const enlace = d && estado.enlaces[d.id];
+    $('formulario').hidden = true;
+    $('recuperar').hidden = true;
+    $('listo-texto').textContent = (d && Number(d.numero) === 1)
+      ? 'Tu primer recurso de XFOCUS AI Marketing Toolkit está listo.'
+      : 'Tu recurso de XFOCUS AI Marketing Toolkit está listo.';
+    texto('listo-nombre', d ? 'XFOCUS ' + d.nombre + '.' : '');
+    const boton = $('listo-boton');
+    if (enlace) { boton.href = enlace; boton.setAttribute('data-abrir', d.id); boton.hidden = false; } else { boton.hidden = true; }
+    $('listo-paso').textContent = (d && d.ultimoPaso) || 'Aplícalo en tu negocio.';
+    $('listo-correo').hidden = !correoEnviado;
+    $('listo').hidden = false;
+  }
+
+  function mostrarFormulario() {
+    $('listo').hidden = true;
+    $('formulario').hidden = false;
+    $('recuperar').hidden = false;
+    const b = $('enviar');
+    b.disabled = false; b.textContent = TEXTO_BOTON;
+  }
+
+  /* Registro: llama al endpoint de Apps Script con fetch (sin contraseñas ni datos en la URL) */
+  const f = $('formulario');
+  const btn = $('enviar');
+  const err = $('error');
+  const idDestacado = () => (DESTACADO ? DESTACADO.id : '');
+  f.addEventListener('focusin', () => evento('lead_form_start', { resource_id: idDestacado() }), { once: true });
+  f.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    err.textContent = '';
+    const datos = {
+      nombre: f.nombre.value.trim(),
+      correo: f.correo.value.trim(),
+      whatsapp: f.whatsapp.value.trim(),
+      web: f.web.value,
+      acepto: f.acepto.checked,
+      recurso: idDestacado()
+    };
+    const fallo = (mensaje, foco, tipo) => { err.textContent = mensaje; if (foco) foco.focus(); evento('lead_form_error', { resource_id: idDestacado(), error_type: tipo }); };
+    if (!datos.nombre) return fallo('Escribe tu nombre.', f.nombre, 'validacion');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(datos.correo)) return fallo('Revisa tu correo: parece incompleto.', f.correo, 'validacion');
+    if (!datos.acepto) return fallo('Marca la casilla para poder enviarte el recurso.', null, 'validacion');
+    evento('lead_form_submit', { resource_id: idDestacado() });
+    if (!ENDPOINT) return fallo('El registro todavía no está conectado en esta página. Inténtalo más tarde.', null, 'sin_servidor');
+    btn.disabled = true; btn.textContent = 'Enviando…';
+    try {
+      const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ accion: 'registrar' }, datos)) });
+      const res = await r.json();
+      if (res && res.ok) {
+        estado.registrado = true;
+        estado.enlaces = res.recursos || {};
+        guardarClave(res.clave);
+        evento('lead_form_success', { resource_id: idDestacado() });
+        repintar();
+        mostrarListo(!!res.correoEnviado);
+        $('listo').focus({ preventScroll: true });
+        ir('listo');
+      } else {
+        fallo((res && res.error) || 'No se pudo registrar. Inténtalo de nuevo.', null, 'servidor');
+        btn.disabled = false; btn.textContent = TEXTO_BOTON;
+      }
+    } catch (x) {
+      fallo('Hubo un problema de conexión. Inténtalo de nuevo en un momento.', null, 'conexion');
+      btn.disabled = false; btn.textContent = TEXTO_BOTON;
+    }
+  });
+
+  $('otro-correo').addEventListener('click', function () {
+    borrarClave();
+    estado.registrado = false; estado.enlaces = {};
+    repintar();
+    mostrarFormulario();
+    f.correo.value = '';
+    f.nombre.focus();
+  });
+
+  document.addEventListener('click', function (e) {
+    const destino = e.target.closest('[data-ir]');
+    if (destino) {
+      e.preventDefault();
+      if (destino.getAttribute('data-cta')) evento('resource_cta_click', { resource_id: destino.getAttribute('data-cta') });
+      ir(destino.getAttribute('data-ir'));
+      if (destino.getAttribute('data-ir') === 'acceso' && !f.hidden) setTimeout(() => f.nombre.focus({ preventScroll: true }), reducir ? 0 : 500);
+      return;
+    }
+    const abrir = e.target.closest('[data-abrir]');
+    if (abrir) { evento('resource_open', { resource_id: abrir.getAttribute('data-abrir') }); return; }
+    if (e.target.closest('[data-asesoria]')) evento('consultation_click');
+  });
+
+  const vistos = {};
+  const observador = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entradas) {
+    entradas.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      const id = en.target.getAttribute('data-id');
+      if (id && !vistos[id]) { vistos[id] = true; evento('resource_view', { resource_id: id }); }
+      observador.unobserve(en.target);
+    });
+  }, { threshold: 0.5 }) : null;
+  function observarVistas() {
+    if (!observador) return;
+    document.querySelectorAll('#destacado[data-id], .tarjeta.disponible').forEach(el => {
+      if (!vistos[el.getAttribute('data-id')]) observador.observe(el);
+    });
+  }
+
+  /* Quien ya se registró en este navegador recupera su acceso */
+  async function recuperarAcceso() {
+    const clave = leerClave();
+    if (!clave || !ENDPOINT) return;
+    try {
+      const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ accion: 'acceso', clave: clave }) });
+      const res = await r.json();
+      if (res && res.ok) {
+        estado.registrado = true;
+        estado.enlaces = res.recursos || {};
+        repintar();
+        mostrarListo(false);
+      } else {
+        borrarClave();
+      }
+    } catch (x) { /* sin conexión: se mantiene el formulario */ }
+  }
+
+  function avisar(mensaje) {
+    const aviso = $('aviso');
+    aviso.textContent = mensaje;
+    aviso.hidden = false;
+    clearTimeout(avisar.espera);
+    avisar.espera = setTimeout(() => { aviso.hidden = true; }, 3500);
+  }
+
+  if (DATOS.vistaPrevia) {
+    const barra = $('vista-previa');
+    barra.hidden = false;
+    barra.addEventListener('click', function (e) {
+      const b = e.target.closest('button[data-modo]');
+      if (!b) return;
+      const registrado = b.getAttribute('data-modo') === 'registrado';
+      barra.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      estado.registrado = registrado;
+      estado.enlaces = registrado ? (DATOS.enlacesVistaPrevia || {}) : {};
+      repintar();
+      if (registrado) mostrarListo(false); else mostrarFormulario();
+    });
+  }
+
+  if (DATOS.canal) $('enlace-canal').href = DATOS.canal + '?sub_confirmation=1';
+  if (!DESTACADO) $('boton-explorar').setAttribute('data-ir', 'biblioteca');
+  pintarDestacado();
+  pintarBeneficios();
+  pintarAcceso();
+  pintarBiblioteca();
+  recuperarAcceso();
+}
+</script>
+</body>
+</html>
